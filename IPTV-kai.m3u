@@ -4,8 +4,6 @@
 https://cl-2.backend.energeek.cl/bkp/egretroweb/tracks-v1a1/mono.ts.m3u8?token=W3bEnerG33k2026
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1112_EnerGeek_FAN.png" group-title="Animacion" tvg-id="EnerGeekFan" tvg-name="EnerGeek FAN", EnerGeek FAN
 https://cl-2.backend.energeek.cl/bkp/egfanweb/video.m3u8?token=W3bEnerG33k2026
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1691_ZyoonTV.png" group-title="Animacion" tvg-id="ZyoonTV" tvg-name="Zyoon TV",Zyoon TV
-https://183.giatvcdn.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8
 #EXTINF:-1  tvg-logo="http://locomotiontv.com/imgs/loco/logo_white.png" group-title="Animacion" tvg-id="Locomotion" tvg-name="Locomotion", Locomotion
 http://146.19.49.197:81/live/loco_hi/index.m3u8
 #EXTINF:-1  tvg-logo="https://janimotion.com/favicon.png" group-title="Animacion" tvg-id="Janimotion" tvg-name="Janimotion", Janimotion
@@ -58,7 +56,7 @@ https://lstv.duckdns.org:449/hls/stv.m3u8
 https://183.giatvcdn.com/giatv/giatv-kpoptvplay/kpoptvplay/chunks.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1266_EnerGeek_Radio.png" group-title="Radio" tvg-id="EnerGeekRadio" tvg-name="EnerGeek Radio", EnerGeek Radio
 https://cl-2.backend.energeek.cl/bkp/egradioweb/tracks-v1a1/mono.ts.m3u8?token=W3bEnerG33k2026
-#EXTINF:-1  tvg-logo="https://bayrestv.com.ar/logo-bayrestv.png" group-title="Peliculas" tvg-id="BayresTV" tvg-name="BayresTV", BayresTV
+#EXTINF:-1  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrroOZ4RYMYlzGqMQjiIO2QbRNVndEM9PiC-CaRn0PO2AoB_YKyrt6Eigzh4M1gPZaVn5udDL5YzrzxAmyQCj_HTF8Pszo46dk9dABt9TpepY43_IEzT80atZEMaiMcdrqt3lmxAbZYaLwCgr6vDUgV1HlvmhIOJ99UlwAhG2FoHgtCm13CWEugV7Bvg/w1200-h630-p-k-no-nu/bayres-tv-removebg-preview.png" group-title="Peliculas" tvg-id="BayresTV" tvg-name="BayresTV", BayresTV
 https://streaming01.mikrolive.tv/bayrestv/live/chunklist_w1790324222.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/qGddRW4.png" group-title="Internacional" tvg-id="GenTV" tvg-name="GenTV Digital", GenTV Digital
 https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
@@ -68,9 +66,9 @@ https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://www.coolstreaming.us/img/ch/image45017361361.jpg" group-title="Internacional" tvg-id="NextHD" tvg-name="Next HD", Next HD
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/ucv-television.png" group-title="General" tvg-id="UCVTV" tvg-name="UCV Televisión", UCV Televisión
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/54_UCV.png" group-title="General" tvg-id="UCVTV" tvg-name="UCV TV", UCV TV
 https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/ucvtv2/livestream2/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/ucv-television.png" group-title="Retro Nacional" tvg-id="UCVE" tvg-name="UCV Eventos", UCV Eventos
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1152_UCV_2.png" group-title="Retro Nacional" tvg-id="UCVTV2" tvg-name="UCV TV2", UCV TV2
 https://unlimited1-cl-isp.dps.live/ucvtveventos/ucvtveventos.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1dMJh582uegH2pvIzK7JFZBqpEFJJl3tn86xFU5d6qyKo_93zu1SimNybTlmiB49uU4yNdYQzyyrItSvgJSE0X8qhT2lDkr_guWxWUAZe8HqwoEVA0rCCq7Gw6Eiocw06v_yrCX5j_1k/s1600/cooltext322362673602554.png" group-title="Internacional" tvg-id="TIGUERITOS" tvg-name="TIGUERITOS", TIGUERITOS
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
