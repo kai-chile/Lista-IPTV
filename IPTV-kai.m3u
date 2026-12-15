@@ -1,8 +1,8 @@
 #EXTM3U
 
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/energeek-c1.png" group-title="Animacion" tvg-id="EnerGeek" tvg-name="EnerGeek", EnerGeek
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/947_EnerGeek.png" group-title="Animacion" tvg-id="EnerGeek" tvg-name="EnerGeek", EnerGeek
 https://cl-2.backend.energeek.cl/bkp/egretroweb/tracks-v1a1/mono.ts.m3u8?token=W3bEnerG33k2026
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/eg-fan.png" group-title="Animacion" tvg-id="EnerGeekFan" tvg-name="EnerGeek FAN", EnerGeek FAN
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1112_EnerGeek_FAN.png" group-title="Animacion" tvg-id="EnerGeekFan" tvg-name="EnerGeek FAN", EnerGeek FAN
 https://cl-2.backend.energeek.cl/bkp/egfanweb/video.m3u8?token=W3bEnerG33k2026
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1691_ZyoonTV.png" group-title="Animacion" tvg-id="ZyoonTV" tvg-name="Zyoon TV",Zyoon TV
 https://183.giatvcdn.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8
@@ -10,31 +10,39 @@ https://183.giatvcdn.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8
 http://146.19.49.197:81/live/loco_hi/index.m3u8
 #EXTINF:-1  tvg-logo="https://janimotion.com/favicon.png" group-title="Animacion" tvg-id="Janimotion" tvg-name="Janimotion", Janimotion
 https://janimotion.com/hls/janimotion/index.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/dreikotv.png" group-title="Animacion" tvg-id="DreikoTV" tvg-name="Dreiko TV", Dreiko TV
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/392d658a3b091dae4114aaead80f1e1b.jpg" group-title="Animacion" tvg-id="Lopcomotion2000-2005" tvg-name="Locomotion 2000-2005", Locomotion 2000-2005
+https://serenotv.com/canal-locomotion.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/392d658a3b091dae4114aaead80f1e1b.jpg" group-title="Animacion" tvg-id="Locomotion90" tvg-name="Locomotion 90", Locomotion 90
+https://serenotv.com/canal-locomotion-90.m3u8
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png" group-title="Animacion" tvg-id="DreikoTV" tvg-name="Dreiko TV", Dreiko TV
 https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/lms.png" group-title="Animacion" tvg-id="LMSTV" tvg-name="Canal LMS", Canal LMS
+#EXTINF:-1  tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="Animacion" tvg-id="LMSTV" tvg-name="Canal LMS", Canal LMS
 https://183.giatvcdn.com/ssh101/ssh101/canallms/chunks.m3u8
 #EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjWRlf2MwJwIRS5gIHbHFRnAr5qv99bQ6uvfAphWENhMZbfiluvcSh95Q&s=10" group-title="Animacion" tvg-id="Jetix" tvg-name="Jetix", Jetix
 https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/gogoplay-tv.png" group-title="Animacion" tvg-id="Gogoplay" tvg-name="Gogoplay TV", Gogoplay TV
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1535_Gogo_Play_Bolivia_HD.png" group-title="Animacion" tvg-id="Gogoplay" tvg-name="Gogoplay TV", Gogoplay TV
 https://183.giatvcdn.com/ssh101/ssh101/gogoplay/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/max-anime-3-c.png" group-title="Animacion" tvg-id="MAXAnime" tvg-name="MAX Anime", MAX Anime
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/vcE1EksxXK0/sddefault.jpg" group-title="Animacion" tvg-id="MAXAnime" tvg-name="MAX Anime", MAX Anime
 https://cdnlive.klicgo.net/maxanime/live/chunklist_w1547260379_DVR.m3u8
 #EXTINF:-1  tvg-logo="https://pbs.twimg.com/profile_images/1262595444368199687/xluAUH_A_400x400.jpg" group-title="Animacion" tvg-id="MagicKids" tvg-name="Magic Kids", Magic Kids 
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/taltal-tv.png" group-title="Animacion" tvg-id="TaltalTVAnimacion" tvg-name="Taltal TV Animacion ", Taltal Animacion 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1262595444368199687/xluAUH_A_400x400.jpg" group-title="Animacion" tvg-id="MagicKidsOk" tvg-name="Magic Kids Ok", Magic kids Ok
+https://kali.vdopanel.com:3365/stream/play.m3u8
+#EXTINF:-1  tvg-logo="https://taltaltv.net/images/1200/25148061/NUEVOLOGO2026-ZWc2xs-_pfcPFmlof05-1A.png" group-title="Animacion" tvg-id="TaltalTVAnimacion" tvg-name="Taltal TV Animacion ", Taltal Animacion 
 https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/taltal-tv.png" group-title="Animacion" tvg-id="TaltalTVAnimacion2" tvg-name="Taltal TV Animacion 2", Taltal TV Animacion 2
+#EXTINF:-1  tvg-logo="https://taltaltv.net/images/1200/25148061/NUEVOLOGO2026-ZWc2xs-_pfcPFmlof05-1A.png" group-title="Animacion" tvg-id="TaltalTVAnimacion2" tvg-name="Taltal TV Animacion 2", Taltal TV Animacion 2
 https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2025/05/canal-retro-magico-150x84.jpg" group-title="Animacion" tvg-id="RetroMagico" tvg-name="Retro Magico", Retro Magico
 https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/392d658a3b091dae4114aaead80f1e1b.jpg" group-title="Animacion" tvg-id="Quantum" tvg-name="Quantum", Quantum
+https://cdn.kift.live/live/quantumtvla/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTU2OWE0YWYtMjRlMS00NTUwLWJmZWUtODFhNzJiMGJlMzI3XkEyXkFqcGc@._V1_.jpg" group-title="Animacion" tvg-id="TheSimpsons" tvg-name="The Simpsons", The Simpsons
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/monitv.png" group-title="Animacion" tvg-id="MoniTV" tvg-name="Moni TV", Moni TV
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1300_Moni_TV.png" group-title="Animacion" tvg-id="MoniTV" tvg-name="Moni TV", Moni TV
 https://183.giatvcdn.com/ssh101/ssh101/monitvhd/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/392d658a3b091dae4114aaead80f1e1b.jpg" group-title="Animacion" tvg-id="RetroToons" tvg-name="Retro Toons", Retro Toons
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209343.png?1797306196" group-title="Animacion" tvg-id="RetroToons" tvg-name="Retro Toons", Retro Toons
 https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/392d658a3b091dae4114aaead80f1e1b.jpg" group-title="Animacion" tvg-id="YumiTV" tvg-name="Yumi TV", Yumi TV
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1911486977913892864/HzACmj4x.png" group-title="Internacional" tvg-id="YumiTV" tvg-name="Yumi TV", Yumi TV
 https://183.giatvcdn.com/giatv/giatv-pruebita/pruebita/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3298-294x165-FFFFFF.jpg" group-title="Clasicos" tvg-id="TELECLASICA" tvg-name="TELECLASICA", TELECLASICA
 https://vtm1.msinteractiva.com/teleclasica/teleclasica/playlist.m3u8?hls_ctx=o4f6ex20
@@ -46,19 +54,19 @@ https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/chunks.m3u8
 https://stream.enlineatv.net/hls/retrotv/1_2/index.m3u8?tkn=1178106818
 #EXTINF:-1 tvg-logo="https://www.sarapiqui.go.cr/wp-content/uploads/2020/11/logo-sarapiqu%C3%AD-esp.png" group-title="Clasicos" tvg-id="STV" tvg-name="STV", STV
 https://lstv.duckdns.org:449/hls/stv.m3u8
-#EXTINF:-1 tvg-logo="https://neotv.cl/assets/img/channels/kpop-tv.png" group-title="Videos Musicales" tvg-id="KpopTV" tvg-name="Kpop TV", Kpop TV
+#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/ab84825a35f92757a3de2a16ebeb34a91474fe42fc2ebb2d06a97a7b76423a1c.png" group-title="Videos Musicales" tvg-id="KpopTV" tvg-name="Kpop TV", Kpop TV
 https://183.giatvcdn.com/giatv/giatv-kpoptvplay/kpoptvplay/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/eg-radio-new.png" group-title="Radio" tvg-id="EnerGeekRadio" tvg-name="EnerGeek Radio", EnerGeek Radio
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1266_EnerGeek_Radio.png" group-title="Radio" tvg-id="EnerGeekRadio" tvg-name="EnerGeek Radio", EnerGeek Radio
 https://cl-2.backend.energeek.cl/bkp/egradioweb/tracks-v1a1/mono.ts.m3u8?token=W3bEnerG33k2026
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/bayrestv.png" group-title="Peliculas" tvg-id="BayresTV" tvg-name="BayresTV", BayresTV
+#EXTINF:-1  tvg-logo="https://bayrestv.com.ar/logo-bayrestv.png" group-title="Peliculas" tvg-id="BayresTV" tvg-name="BayresTV", BayresTV
 https://streaming01.mikrolive.tv/bayrestv/live/chunklist_w1790324222.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/gentv-digital.png" group-title="Internacional" tvg-id="GenTV" tvg-name="GenTV Digital", GenTV Digital
+#EXTINF:-1  tvg-logo="https://i.imgur.com/qGddRW4.png" group-title="Internacional" tvg-id="GenTV" tvg-name="GenTV Digital", GenTV Digital
 https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/telemax.png" group-title="Internacional" tvg-id="TeleMAX" tvg-name="TeleMAX", TeleMAX
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/292_Telemax.png" group-title="Internacional" tvg-id="TeleMAX" tvg-name="TeleMAX", TeleMAX
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/net-tv.png" group-title="Internacional" tvg-id="NetTV" tvg-name="Net TV", Net TV
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/285_Net_TV.png" group-title="Internacional" tvg-id="NetTV" tvg-name="Net TV", Net TV
 https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/next-hd-2.png" group-title="Internacional" tvg-id="NextHD" tvg-name="Next HD", Next HD
+#EXTINF:-1  tvg-logo="https://www.coolstreaming.us/img/ch/image45017361361.jpg" group-title="Internacional" tvg-id="NextHD" tvg-name="Next HD", Next HD
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.cl/assets/img/channels/ucv-television.png" group-title="General" tvg-id="UCVTV" tvg-name="UCV Televisión", UCV Televisión
 https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/ucvtv2/livestream2/playlist.m3u8
@@ -82,15 +90,15 @@ https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 https://183.giatvcdn.com/giatv/giatv-dball/dball/chunks.m3u8
 #EXTINF:-1  tvg-logo="https://i.pinimg.com/originals/9b/d6/2e/9bd62eb341dcd095bf01657f50d37257.jpg" group-title="Animacion" tvg-id="DragonBallSuper" tvg-name="Dragon Ball Super", Dragon Ball Super
 https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/G9gjpVi.png" group-title="RADIOS",Animax Radio
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.animaxradio.com/logoweb.png" group-title="RADIOS",Animax Radio
 http://node-13.zeno.fm:80/0guzsnntsnhvv
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/fIzRGk0.png" group-title="RADIOS",Radio Anime Para Ti
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.radio.net/175/animeparati.png?version=6325d1fc13982ce06dada4ff048a019a2c526faf" group-title="RADIOS",Radio Anime Para Ti
 http://node-03.zeno.fm:80/qpn8mkt8c4duv
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/asImMab.png" group-title="RADIOS",Radio Anime Tu Música Anime
+#EXTINF:-1 tvg-id="" tvg-logo="https://i1.sndcdn.com/avatars-000226185557-xvk5m2-t1080x1080.jpg" group-title="RADIOS",Radio Anime Tu Música Anime
 https://radioanime.radioca.st/stream
-#EXTINF:-1 tvg-id="" tvg-logo="https://irc.animenexus.mx/kiwi/assets/img/logo11.png" group-title="RADIOS",animenexus
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.animenexus.net/wp-content/uploads/2026/06/Logos-Anime-Nexus-Hi-Res-Retro-Colors.png" group-title="RADIOS",animenexus
 http://cast.animenexusla.com:8000/animenexus
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.instant.audio/images/logos/emisoras-com-mx/fan-world-anime.png" group-title="RADIOS",Fan world anime
 https://stream.miradio.in/proxy/fanworld/stream?1792442160106=
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.animeplusradio.com/images/img0008.png" group-title="RADIOS",Anime plus
+#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.colombia.com/canales/anime-plus-radio-4682-v1.jpg" group-title="RADIOS",Anime plus
 https://stream-175.zeno.fm/rfun7q8bt8quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyZnVuN3E4YnQ4cXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Imx3cmllcGpwUlVhZTY4QTZmRXMteVEiLCJpYXQiOjE3NjM0MzU2NDUsImV4cCI6MTc2MzQzNTcwNX0.b220yLLQ1FhQh5NYjC-BUPMFvdWoEU7ws9z8wV6FJWs
