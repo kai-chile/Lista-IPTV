@@ -8,9 +8,9 @@ https://cl-2.backend.energeek.cl/bkp/egfanweb/video.m3u8?token=W3bEnerG33k2026
 http://146.19.49.197:81/live/loco_hi/index.m3u8
 #EXTINF:-1  tvg-logo="https://janimotion.com/favicon.png" group-title="Animacion" tvg-id="Janimotion" tvg-name="Janimotion", Janimotion
 https://janimotion.com/hls/janimotion/index.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/392d658a3b091dae4114aaead80f1e1b.jpg" group-title="Animacion" tvg-id="Lopcomotion2000-2005" tvg-name="Locomotion 2000-2005", Locomotion 2000-2005
+#EXTINF:-1 tvg-logo="http://locomotiontv.com/imgs/loco/logo_white.png" group-title="Animacion" tvg-id="Lopcomotion2000-2005" tvg-name="Locomotion 2000-2005", Locomotion 2000-2005
 https://serenotv.com/canal-locomotion.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/392d658a3b091dae4114aaead80f1e1b.jpg" group-title="Animacion" tvg-id="Locomotion90" tvg-name="Locomotion 90", Locomotion 90
+#EXTINF:-1 tvg-logo="https://www.gonzo-gonzo.com/media/k2/items/cache/4b9f9da50cf2f358abdcd4a4321104f9_XL.jpg" group-title="Animacion" tvg-id="Locomotion90" tvg-name="Locomotion 90", Locomotion 90
 https://serenotv.com/canal-locomotion-90.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png" group-title="Animacion" tvg-id="DreikoTV" tvg-name="Dreiko TV", Dreiko TV
 https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
@@ -32,7 +32,7 @@ https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/playlis
 https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2025/05/canal-retro-magico-150x84.jpg" group-title="Animacion" tvg-id="RetroMagico" tvg-name="Retro Magico", Retro Magico
 https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/392d658a3b091dae4114aaead80f1e1b.jpg" group-title="Animacion" tvg-id="Quantum" tvg-name="Quantum", Quantum
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ_NcTvZKpx8MQPFZ3llENBac3yT1Yea4q6AFtLgz2zsCxLiXNAYPhcfxx&s=10g" group-title="Internacional" tvg-id="Quantum" tvg-name="Quantum", Quantum
 https://cdn.kift.live/live/quantumtvla/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTU2OWE0YWYtMjRlMS00NTUwLWJmZWUtODFhNzJiMGJlMzI3XkEyXkFqcGc@._V1_.jpg" group-title="Animacion" tvg-id="TheSimpsons" tvg-name="The Simpsons", The Simpsons
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/chunks.m3u8
