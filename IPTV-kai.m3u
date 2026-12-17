@@ -100,3 +100,13 @@ http://cast.animenexusla.com:8000/animenexus
 https://stream.miradio.in/proxy/fanworld/stream?1792442160106=
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.colombia.com/canales/anime-plus-radio-4682-v1.jpg" group-title="RADIOS",Anime plus
 https://stream-175.zeno.fm/rfun7q8bt8quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyZnVuN3E4YnQ4cXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Imx3cmllcGpwUlVhZTY4QTZmRXMteVEiLCJpYXQiOjE3NjM0MzU2NDUsImV4cCI6MTc2MzQzNTcwNX0.b220yLLQ1FhQh5NYjC-BUPMFvdWoEU7ws9z8wV6FJWs
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOlvMDFFWAa2d3xCm5EJjB01g4MrW-cQ4mEtH2KIm0TrCnN5REIOqI53L&s=10" group-title="Animacion" tvg-id="TL+ElSalvador" tvg-name="TL+ El Salvador", TL+ El Salvador
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ2J66KgmFlYUX0jzB57YGnvuQbUhHFB14SxBM2wC3DQwDdHZtLrVDSBjHElpGIxkEOmXCRQaa6D_5oiXMBYNH4OkbnDteITS-3ZtzUO3zma21TIKDFvMToEHGFeJQq8nrAVJ7gd6yS7vSOyFZNyLpCQJOaYSOg9hV-3hQwHKeqLZkR_KTO2xMnLUAVgTF/w557-h466/2296_sin_titulo_20261018190700.png" group-title="Animacion" tvg-id="TL+SantaAna(ElSalvador)" tvg-name="TL+ Santa Ana (El Salvador)", TL+ Santa Ana (El Salvador)
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://sintoniza.tv/wp-content/uploads/2026/09/spsnk-tv.png" group-title="Animacion" tvg-id="SPSNKTV" tvg-name="SPSNK TV", SPSNK TV
+https://unlimited2-cl-isp.dps.live/supersonikatv/supersonikatv.smil/supersonikatv/livestream1/chunks.m3u8?nimblesessionid=860404510
+#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/c66dd57b6f5e78859ea3262d9bac5ab7dea70ce044dbcf04ed2214b471e87e4f.png" group-title="Clasicos" tvg-id="Canal17TVNosara" tvg-name="Canal 17 TV Nosara", Canal 17 TV Nosara
+https://nosaravdo.online:3707/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3896-294x165-FFFFFF.jpg" group-title="Clasicos" tvg-id="BestClasicosTV" tvg-name="Best Clasicos TV", Best Clasicos TV
+https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
