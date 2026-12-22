@@ -52,6 +52,8 @@ https://lstv.duckdns.org:449/hls/stv.m3u8
 https://cl-2.backend.energeek.cl/bkp/egradioweb/tracks-v1a1/mono.ts.m3u8?token=W3bEnerG33k2026
 #EXTINF:-1  tvg-logo="https://i.imgur.com/qGddRW4.png" group-title="Internacional" tvg-id="GenTV" tvg-name="GenTV Digital", GenTV Digital
 https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrroOZ4RYMYlzGqMQjiIO2QbRNVndEM9PiC-CaRn0PO2AoB_YKyrt6Eigzh4M1gPZaVn5udDL5YzrzxAmyQCj_HTF8Pszo46dk9dABt9TpepY43_IEzT80atZEMaiMcdrqt3lmxAbZYaLwCgr6vDUgV1HlvmhIOJ99UlwAhG2FoHgtCm13CWEugV7Bvg/w1200-h630-p-k-no-nu/bayres-tv-removebg-preview.png" group-title="Peliculas" tvg-id="BayresTV" tvg-name="BayresTV", BayresTV
+https://streaming01.mikrolive.tv/bayrestv/live/chunklist_w1611935225.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/292_Telemax.png" group-title="Internacional" tvg-id="TeleMAX" tvg-name="TeleMAX", TeleMAX
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/285_Net_TV.png" group-title="Internacional" tvg-id="NetTV" tvg-name="Net TV", Net TV
