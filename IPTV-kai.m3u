@@ -8,10 +8,6 @@ https://cl-2.backend.energeek.cl/bkp/egfanweb/video.m3u8?token=W3bEnerG33k2026
 http://146.19.49.197:81/live/loco_hi/index.m3u8
 #EXTINF:-1  tvg-logo="https://janimotion.com/favicon.png" group-title="Animacion" tvg-id="Janimotion" tvg-name="Janimotion", Janimotion
 https://janimotion.com/hls/janimotion/index.m3u8
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/imgs/loco/logo_white.png" group-title="Animacion" tvg-id="Lopcomotion2000-2005" tvg-name="Locomotion 2000-2005", Locomotion 2000-2005
-https://serenotv.com/canal-locomotion.m3u8?t=1797985263.bF2sdBK7NmCkP6vG2mkLRt
-#EXTINF:-1 tvg-logo="https://www.gonzo-gonzo.com/media/k2/items/cache/4b9f9da50cf2f358abdcd4a4321104f9_XL.jpg" group-title="Animacion" tvg-id="Locomotion90" tvg-name="Locomotion 90", Locomotion 90
-https://serenotv.com/canal-locomotion-90.m3u8?t=1797985456.cdday4NZDStsHWVF2ckUlq
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrJ7F3_R_52vRnB6kgltnjWLeueqEDV5AVbQ9Y9E-EfD7soCzMPrcAsyTnbfWXEI_GH0i-F6GGik7fWLv-Jk0RBE3XAtDM4QOLf8oY209RbIkfTmsan2-Vn5h-SdCWIgpsIQSLyJv_tGm96SiBr3pGdYcf4GM0o0RCsCxHp65UY3CHJBufvZFdUPaMvGM/s1600/anxtvlivelg.png" group-title="Animacion" tvg-id="AnimeXTV" tvg-name="Anime XTV", Anime XTV
 http://146.19.49.197:81/live/animextv_hi/index.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png" group-title="Animacion" tvg-id="DreikoTV" tvg-name="Dreiko TV", Dreiko TV
