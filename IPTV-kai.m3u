@@ -1,21 +1,30 @@
 #EXTM3U
 
+########## Animacion #########
+
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/947_EnerGeek.png" group-title="Animacion" tvg-id="EnerGeek" tvg-name="EnerGeek", EnerGeek
 https://cl-2.backend.energeek.cl/bkp/egretroweb/tracks-v1a1/mono.ts.m3u8?token=W3bEnerG33k2026
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1112_EnerGeek_FAN.png" group-title="Animacion" tvg-id="EnerGeekFan" tvg-name="EnerGeek FAN", EnerGeek FAN
 https://cl-2.backend.energeek.cl/bkp/egfanweb/video.m3u8?token=W3bEnerG33k2026
 #EXTINF:-1  tvg-logo="http://locomotiontv.com/imgs/loco/logo_white.png" group-title="Animacion" tvg-id="Locomotion" tvg-name="Locomotion", Locomotion
 http://146.19.49.197:81/live/loco_hi/index.m3u8
+#EXTINF:-1 tvg-logo="http://locomotiontv.com/imgs/loco/logo_white.png" group-title="Animacion" tvg-id="Locomotion2" tvg-name="Locomotion 2", Locomotion 2
+https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://locomotiontv.com/imgs/loco/logo_white.png" group-title="Animacion" tvg-id="Locomotion4" tvg-name="Locomotion 4", Locomotion 4
+https://gateway33.vaughnsoft.net/vl/necrox.m3u8
 #EXTINF:-1  tvg-logo="https://janimotion.com/favicon.png" group-title="Animacion" tvg-id="Janimotion" tvg-name="Janimotion", Janimotion
 https://janimotion.com/hls/janimotion/index.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/488_Anime_Zone_TV.png" group-title="Animacion" tvg-id="AnimeStation2" tvg-name="AnimeStation 2", AnimeStation 2 (Vaughnsoft)
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrJ7F3_R_52vRnB6kgltnjWLeueqEDV5AVbQ9Y9E-EfD7soCzMPrcAsyTnbfWXEI_GH0i-F6GGik7fWLv-Jk0RBE3XAtDM4QOLf8oY209RbIkfTmsan2-Vn5h-SdCWIgpsIQSLyJv_tGm96SiBr3pGdYcf4GM0o0RCsCxHp65UY3CHJBufvZFdUPaMvGM/s1600/anxtvlivelg.png" group-title="Animacion" tvg-id="AnimeXTV" tvg-name="Anime XTV", Anime XTV
 http://146.19.49.197:81/live/animextv_hi/index.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png" group-title="Animacion" tvg-id="DreikoTV" tvg-name="Dreiko TV", Dreiko TV
 https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="Animacion" tvg-id="LMSTV" tvg-name="Canal LMS", Canal LMS
 https://183.giatvcdn.com/ssh101/ssh101/canallms/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjWRlf2MwJwIRS5gIHbHFRnAr5qv99bQ6uvfAphWENhMZbfiluvcSh95Q&s=10" group-title="Animacion" tvg-id="Jetix" tvg-name="Jetix", Jetix
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjWRlf2MwJwIRS5gIHbHFRnAr5qv99bQ6uvfAphWENhMZbfiluvcSh95Q&s=10" group-title="Animacion" tvg-id="JetixRetro" tvg-name="Jetix Retro", Jetix Retro
 https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjWRlf2MwJwIRS5gIHbHFRnAr5qv99bQ6uvfAphWENhMZbfiluvcSh95Q&s=10" group-title="Animacion" tvg-id="JetixHD" tvg-name="Jetix HD", Jetix HD
+https://app.viloud.tv/hls/channel/bb9a97feec50f7a1b3e1473d38f5fc59.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1535_Gogo_Play_Bolivia_HD.png" group-title="Animacion" tvg-id="Gogoplay" tvg-name="Gogoplay TV", Gogoplay TV
 https://183.giatvcdn.com/ssh101/ssh101/gogoplay/chunks.m3u8
 #EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/vcE1EksxXK0/sddefault.jpg" group-title="Animacion" tvg-id="MAXAnime" tvg-name="MAX Anime", MAX Anime
@@ -24,22 +33,58 @@ https://cdnlive.klicgo.net/hls/maxanime/0_1/index.m3u8?tkn=3884766574
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1262595444368199687/xluAUH_A_400x400.jpg" group-title="Animacion" tvg-id="MagicKidsOk" tvg-name="Magic Kids Ok", Magic kids Ok
 https://kali.vdopanel.com:3365/stream/play.m3u8
-#EXTINF:-1  tvg-logo="https://taltaltv.net/images/1200/25148061/NUEVOLOGO2026-ZWc2xs-_pfcPFmlof05-1A.png" group-title="Animacion" tvg-id="TaltalTVAnimacion" tvg-name="Taltal TV Animacion ", Taltal TV Animacion
-https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1262595444368199687/xluAUH_A_400x400.jpg" group-title="Animacion" tvg-id="ElMagicHD" tvg-name="El Magic HD", El Magic HD
+https://kali.vdopanel.com:3365/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2025/05/canal-retro-magico-150x84.jpg" group-title="Animacion" tvg-id="RetroMagico" tvg-name="Retro Magico", Retro Magico
 https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://delminetworksllc.odoo.com/web/image/website/1/logo/Delmi%20Networks%20LLC?unique=17818d8" group-title="Animacion" tvg-id="Delmi" tvg-name="Delmi", Delmi
 https://183.giatvcdn.com/giatvplayout7/giatv-209474/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/392d658a3b091dae4114aaead80f1e1b.jpg" group-title="Animacion" tvg-id="Quantum" tvg-name="Quantum", Quantum
-https://cdn.kift.live/live/quantumtvla/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTU2OWE0YWYtMjRlMS00NTUwLWJmZWUtODFhNzJiMGJlMzI3XkEyXkFqcGc@._V1_.jpg" group-title="Animacion" tvg-id="TheSimpsons" tvg-name="The Simpsons", The Simpsons
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1300_Moni_TV.png" group-title="Animacion" tvg-id="MoniTV" tvg-name="Moni TV", Moni TV
-https://183.giatvcdn.com/ssh101/ssh101/monitvhd/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209343.png?1797306196" group-title="Animacion" tvg-id="RetroToons" tvg-name="Retro Toons", Retro Toons
 https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1911486977913892864/HzACmj4x.png" group-title="Internacional" tvg-id="YumiTV" tvg-name="Yumi TV", Yumi TV
-https://183.giatvcdn.com/giatv/giatv-pruebita/pruebita/chunks.m3u8
+#EXTINF:-1  tvg-logo="https://i.pinimg.com/originals/9b/d6/2e/9bd62eb341dcd095bf01657f50d37257.jpg" group-title="Animacion" tvg-id="DragonBall" tvg-name="Dragon Ball", Dragon Ball
+https://183.giatvcdn.com/giatv/giatv-dball/dball/chunks.m3u8
+#EXTINF:-1  tvg-logo="https://i.pinimg.com/originals/9b/d6/2e/9bd62eb341dcd095bf01657f50d37257.jpg" group-title="Animacion" tvg-id="DragonBallSuper" tvg-name="Dragon Ball Super", Dragon Ball Super
+https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOlvMDFFWAa2d3xCm5EJjB01g4MrW-cQ4mEtH2KIm0TrCnN5REIOqI53L&s=10" group-title="Animacion" tvg-id="TL+ElSalvador" tvg-name="TL+ El Salvador", TL+ El Salvador
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ2J66KgmFlYUX0jzB57YGnvuQbUhHFB14SxBM2wC3DQwDdHZtLrVDSBjHElpGIxkEOmXCRQaa6D_5oiXMBYNH4OkbnDteITS-3ZtzUO3zma21TIKDFvMToEHGFeJQq8nrAVJ7gd6yS7vSOyFZNyLpCQJOaYSOg9hV-3hQwHKeqLZkR_KTO2xMnLUAVgTF/w557-h466/2296_sin_titulo_20261018190700.png" group-title="Animacion" tvg-id="TL+SantaAna(ElSalvador)" tvg-name="TL+ Santa Ana (El Salvador)", TL+ Santa Ana (El Salvador)
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://static0.gamerantimages.com/wordpress/wp-content/uploads/2020/10/toonami.jpg?w=1200&h=900&fit=crop" group-title="Animacion" tvg-id="TOONAMI" tvg-name="TOONAMI", TOONAMI
+https://envivo.cncity.live/hls/envivo.m3u8
+#EXTINF:-1 tvg-logo="http://locomotiontv.com/imgs/loco/logo_white.png" group-title="Animacion" tvg-id="SPSNKTV" tvg-name="SPSNKTV", SPSNKTV
+https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/supersonikatv/livestream1/chunks.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Animacion" tvg-id="Primired" tvg-name="Primired", Primired
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/spTSnzcp/Logo-Anime-Visi-n.png" group-title="Animacion" tvg-id="AnimeVision" tvg-name="Anime Vision", Anime Vision
+https://daiconnect.com/live/hls/tvup/tvfy-animevision/.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TD1wyybD/Logo-Anime-Vision-Classics.png" group-title="Animacion" tvg-id="AnimeVisionClassic" tvg-name="Anime Vision Classic", Anime Vision Classic
+https://daiconnect.com/live/hls/tvup/tvfy-animevisionclassics/.m3u8
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/SnKYZSmrxNY/maxresdefault.jpg" group-title="Animacion" tvg-id="AnimaKids" tvg-name="Anima Kids", Anima Kids
+https://live-evg8.tv360.bitel.com.pe/bitel/animakids/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://creokids.in/__l5e/assets-v1/f7a6a2a6-82f3-4a93-8c2d-ac07d0324b46/creo-kids-logo.png" group-title="Animacion" tvg-id="CreoKids" tvg-name="Creo Kids", Creo Kids
+https://live-evg16.tv360.bitel.com.pe/bitel/CreoKidsSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2XoHLkDZi64pB_eae81k6dzAKtb521-MFIeDxnFvFDXjWr8lgEvFqpJ4&s=10" group-title="Animacion" tvg-id="AniHD" tvg-name=" Ani HD", Ani HD
+https://183.giatvcdn.com/giatvplayout7/giatv-209624/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zBjGz3dQ/Logoetctv.png" group-title="Animacion" tvg-id="ETCTV" tvg-name="ETC TV", ETC TV
+http://190.60.39.218:8000/play/a05m
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/lostmedia/images/e/ec/Adult-swim1.jpg/revision/latest?cb=20240512040249&path-prefix=es" group-title="Animacion" tvg-id="AdultSwimLA" tvg-name="Adult Swim LA", Adul Swim LA
+http://190.60.39.218:8000/play/a05x
+#EXTINF:-1 tvg-logo="http://imgfz.com/i/ZhE9QqM.png" group-title="Animacion" tvg-id="CartoonNetwork" tvg-name="Cartoon Network", Cartoon Network
+http://190.60.39.218:8000/play/a06h
+#EXTINF:-1 tvg-logo="https://i.ibb.co/svNHDzF/Logo-Tooncast.png" group-title="Animacion" tvg-id="TOONCAST" tvg-name="TOONCAST", TOONCAST
+https://streaming.onnethn.com/TOONCAST/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nmp23M7/Logo-Bitme.png" group-title="Animacion" tvg-id="Bitme" tvg-name="Bitme", Bitme
+http://186.148.196.100:8000/play/a00h
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSE_ObMEFuZn-ah7h9AkIf3eTjXPdU-zZOcikh3l076Q&s=10" group-title="Animacion" tvg-id="MemoriasToons" tvg-name="Memorias Toons", Memorias Toons
+http://190.60.39.218:8000/play/a026
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIOKLxuEMiAtCRAN3BlffWGcUuUmiTIGsImlqKyK7tows-GXyz_Y-EQvs&s=10" group-title="Animacion" tvg-id="Animotion" tvg-name="Animotion", Animotion
+http://190.60.39.218:8000/play/a03d
+
+
+########## Clasicos ##########
+
 #EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3298-294x165-FFFFFF.jpg" group-title="Clasicos" tvg-id="TELECLASICA" tvg-name="TELECLASICA", TELECLASICA
 https://vtm1.msinteractiva.com/teleclasica/teleclasica/playlist.m3u8?hls_ctx=o4f6ex20
 #EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2022/01/Canal-Mi-TV-Television-Clasica-en-vivo-150x96.jpg" group-title="Clasicos" tvg-id="MiTV" tvg-name="Mi TV", Mi TV
@@ -48,59 +93,88 @@ https://mitv.getstreamhosting.com:1936/live/live/chunklist_w1917734841.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/zLkTnFfdGGq5-cuY0DBvsCoiRUToWFA8rcm_Z3ieUr7rwgmzyojRXIfqMXt9dm4ocjs" group-title="Clasicos" tvg-id="RetroTvOnline" tvg-name="Retro TV Online", Retro TV Online
 https://stream.enlineatv.net/hls/retrotv/2_1/index.m3u8?tkn=4094078229
-#EXTINF:-1 tvg-logo="https://www.sarapiqui.go.cr/wp-content/uploads/2020/11/logo-sarapiqu%C3%AD-esp.png" group-title="Clasicos" tvg-id="STV" tvg-name="STV", STV
-https://lstv.duckdns.org:449/hls/stv.m3u8
-#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1266_EnerGeek_Radio.png" group-title="Radio" tvg-id="EnerGeekRadio" tvg-name="EnerGeek Radio", EnerGeek Radio
-https://cl-2.backend.energeek.cl/bkp/egradioweb/tracks-v1a1/mono.ts.m3u8?token=W3bEnerG33k2026
+#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/c66dd57b6f5e78859ea3262d9bac5ab7dea70ce044dbcf04ed2214b471e87e4f.png" group-title="Clasicos" tvg-id="Canal17TVNosara" tvg-name="Canal 17 TV Nosara", Canal 17 TV Nosara
+https://nosaravdo.online:3707/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3896-294x165-FFFFFF.jpg" group-title="Clasicos" tvg-id="BestClasicosTV" tvg-name="Best Clasicos TV", Best Clasicos TV
+https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
+
+
+########## Internacional ##########
+
+#EXTINF:-1 tvg-logo="https://gia.tv/channels/logo/392d658a3b091dae4114aaead80f1e1b.jpg" group-title="Internacional" tvg-id="Quantum" tvg-name="Quantum", Quantum
+https://cdn.kift.live/live/quantumtvla/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1911486977913892864/HzACmj4x.png" group-title="Internacional" tvg-id="YumiTV" tvg-name="Yumi TV", Yumi TV
+https://183.giatvcdn.com/giatv/giatv-pruebita/pruebita/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://www.sarapiqui.go.cr/wp-content/uploads/2020/11/logo-sarapiqu%C3%AD-esp.png" group-title="Internacional" tvg-id="STV" tvg-name="STV", STV
+https://tiquiciatv.com/hls/stv.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/qGddRW4.png" group-title="Internacional" tvg-id="GenTV" tvg-name="GenTV Digital", GenTV Digital
 https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrroOZ4RYMYlzGqMQjiIO2QbRNVndEM9PiC-CaRn0PO2AoB_YKyrt6Eigzh4M1gPZaVn5udDL5YzrzxAmyQCj_HTF8Pszo46dk9dABt9TpepY43_IEzT80atZEMaiMcdrqt3lmxAbZYaLwCgr6vDUgV1HlvmhIOJ99UlwAhG2FoHgtCm13CWEugV7Bvg/w1200-h630-p-k-no-nu/bayres-tv-removebg-preview.png" group-title="Peliculas" tvg-id="BayresTV" tvg-name="BayresTV", BayresTV
-https://streaming01.mikrolive.tv/bayrestv/live/chunklist_w1611935225.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/292_Telemax.png" group-title="Internacional" tvg-id="TeleMAX" tvg-name="TeleMAX", TeleMAX
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/285_Net_TV.png" group-title="Internacional" tvg-id="NetTV" tvg-name="Net TV", Net TV
 https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://www.coolstreaming.us/img/ch/image45017361361.jpg" group-title="Internacional" tvg-id="NextHD" tvg-name="Next HD", Next HD
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
-#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/54_UCV.png" group-title="General" tvg-id="UCVTV" tvg-name="UCV TV", UCV TV
-https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/ucvtv2/livestream2/playlist.m3u8
-#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1152_UCV_2.png" group-title="Retro Nacional" tvg-id="UCVTV2" tvg-name="UCV TV2", UCV TV2
-https://unlimited1-cl-isp.dps.live/ucvtveventos/ucvtveventos.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1dMJh582uegH2pvIzK7JFZBqpEFJJl3tn86xFU5d6qyKo_93zu1SimNybTlmiB49uU4yNdYQzyyrItSvgJSE0X8qhT2lDkr_guWxWUAZe8HqwoEVA0rCCq7Gw6Eiocw06v_yrCX5j_1k/s1600/cooltext322362673602554.png" group-title="Internacional" tvg-id="TIGUERITOS" tvg-name="TIGUERITOS", TIGUERITOS
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
+
+
+########## Peliculas ##########
+
+#EXTINF:-1  tvg-logo="https://taltaltv.net/images/1200/25148061/NUEVOLOGO2026-ZWc2xs-_pfcPFmlof05-1A.png" group-title="Peliculas" tvg-id="TaltalTVAnimacion" tvg-name="Taltal TV Animacion ", Taltal TV Animacion
+https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1300_Moni_TV.png" group-title="Peliculas" tvg-id="MoniTV" tvg-name="Moni TV", Moni TV
+https://183.giatvcdn.com/ssh101/ssh101/monitvhd/chunks.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ent-channel.png" group-title="Peliculas" tvg-id="EntChannel" tvg-name="Ent Channel", Ent Channel
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ent-family.png" group-title="Peliculas" tvg-id="EntFamily" tvg-name="Ent Family", Ent Family
 https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrroOZ4RYMYlzGqMQjiIO2QbRNVndEM9PiC-CaRn0PO2AoB_YKyrt6Eigzh4M1gPZaVn5udDL5YzrzxAmyQCj_HTF8Pszo46dk9dABt9TpepY43_IEzT80atZEMaiMcdrqt3lmxAbZYaLwCgr6vDUgV1HlvmhIOJ99UlwAhG2FoHgtCm13CWEugV7Bvg/w1200-h630-p-k-no-nu/bayres-tv-removebg-preview.png" group-title="Peliculas" tvg-id="BayresTV" tvg-name="BayresTV", BayresTV
+https://streaming01.mikrolive.tv/bayrestv/live/chunklist_w1611935225.m3u8
+#EXTINF:-1 tvg-logo="https://fmh.la/img/logo_kids.png" group-title="Peliculas" tvg-id="FMHKids" tvg-name="FMH Kids", FMH Kids
+http://38.210.105.10:8000/play/a0ja
+#EXTINF:-1 tvg-logo="https://fmh.la/img/logo_movies.png" group-title="Peliculas" tvg-id="FMHMovies" tvg-name="FMH Movies", FMH Movies
+http://45.186.254.75:8000/play/a07j
+#EXTINF:-1 tvg-logo="https://fmh.la/img/logo_family.png" group-title="Peliculas" tvg-id="FMHFamily" tvg-name="FMH Family", FMH Family
+http://38.210.105.10:8000/play/a07q
+
+########## General ##########
+
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/54_UCV.png" group-title="General" tvg-id="UCVTV" tvg-name="UCV TV", UCV TV
+https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/ucvtv2/livestream2/playlist.m3u8
+
+
+########## Retro Nacional ##########
+
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1152_UCV_2.png" group-title="Retro Nacional" tvg-id="UCVTV2" tvg-name="UCV TV2", UCV TV2
+https://unlimited1-cl-isp.dps.live/ucvtveventos/ucvtveventos.smil/playlist.m3u8
+
+
+########## Videos Musicales ##########
+
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/totalmusic.png" group-title="Videos Musicales" tvg-id="TotalMusic" tvg-name="TotalMusic", TotalMusic
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/totalmusic-80s.png" group-title="Videos Musicales" tvg-id="TotalMusic80" tvg-name="TotalMusic 80", TotalMusic 80
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/totalmusic-00s.png" group-title="Videos Musicales" tvg-id="TotalMusic2000" tvg-name="TotalMusic 2000", TotalMusic 2000
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/neotv-digital.png" group-title="Internacional" tvg-id="NeoTV" tvg-name="Neo TV", Neo TV
-https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
-#EXTINF:-1  tvg-logo="https://i.pinimg.com/originals/9b/d6/2e/9bd62eb341dcd095bf01657f50d37257.jpg" group-title="Animacion" tvg-id="DragonBall" tvg-name="Dragon Ball", Dragon Ball
-https://183.giatvcdn.com/giatv/giatv-dball/dball/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://i.pinimg.com/originals/9b/d6/2e/9bd62eb341dcd095bf01657f50d37257.jpg" group-title="Animacion" tvg-id="DragonBallSuper" tvg-name="Dragon Ball Super", Dragon Ball Super
-https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.animaxradio.com/logoweb.png" group-title="RADIOS",Animax Radio
+
+
+########## Radios ##########
+
+#EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1266_EnerGeek_Radio.png" group-title="Radios" tvg-id="EnerGeekRadio" tvg-name="EnerGeek Radio", EnerGeek Radio
+https://cl-2.backend.energeek.cl/bkp/egradioweb/tracks-v1a1/mono.ts.m3u8?token=W3bEnerG33k2026
+#EXTINF:-1 tvg-logo="https://www.animaxradio.com/logoweb.png" group-title="Radios" tvg-id="AnimaRadio" tvg-name="Animax Radio", Animax Radio
 http://node-13.zeno.fm:80/0guzsnntsnhvv
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.radio.net/175/animeparati.png?version=6325d1fc13982ce06dada4ff048a019a2c526faf" group-title="RADIOS",Radio Anime Para Ti
+#EXTINF:-1 tvg-logo="https://www.radio.net/175/animeparati.png?version=6325d1fc13982ce06dada4ff048a019a2c526faf" group-title="Radios" tvg-id="RadioAnimeparaTi" tvg-name="Radio Anime para Ti", Radio anime para Ti
 http://node-03.zeno.fm:80/qpn8mkt8c4duv
-#EXTINF:-1 tvg-id="" tvg-logo="https://i1.sndcdn.com/avatars-000226185557-xvk5m2-t1080x1080.jpg" group-title="RADIOS",Radio Anime Tu Música Anime
+#EXTINF:-1 tvg-logo="https://i1.sndcdn.com/avatars-000226185557-xvk5m2-t1080x1080.jpg" group-title="Radios" tvg-id="RadioAnimeTuMúsicaAnime" tvg-name="Radio Anime Tu Música Anime", Radio Anime Tu Música Anime
 https://radioanime.radioca.st/stream
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.animenexus.net/wp-content/uploads/2026/06/Logos-Anime-Nexus-Hi-Res-Retro-Colors.png" group-title="RADIOS",animenexus
+#EXTINF:-1 tvg-logo="https://www.animenexus.net/wp-content/uploads/2026/06/Logos-Anime-Nexus-Hi-Res-Retro-Colors.png" group-title="Radios" tvg-id="Animenexus" tvg-name="Animenexus",Animenexus 
 http://cast.animenexusla.com:8000/animenexus
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.instant.audio/images/logos/emisoras-com-mx/fan-world-anime.png" group-title="RADIOS",Fan world anime
+#EXTINF:-1 tvg-logo="https://cdn.instant.audio/images/logos/emisoras-com-mx/fan-world-anime.png" group-title="Radios" tvg-id="FanWorldAnime" tvg-name="Fan World Anime", Fan World anime
 https://stream.miradio.in/proxy/fanworld/stream?1792442160106=
-#EXTINF:-1 tvg-id="" tvg-logo="https://cdn.colombia.com/canales/anime-plus-radio-4682-v1.jpg" group-title="RADIOS",Anime plus
+#EXTINF:-1 tvg-logo="https://cdn.colombia.com/canales/anime-plus-radio-4682-v1.jpg" group-title="Radios" tvg-id="AnimePlus" tvg-name="Anime Plus", Anime Plus
 https://stream-175.zeno.fm/rfun7q8bt8quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyZnVuN3E4YnQ4cXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Imx3cmllcGpwUlVhZTY4QTZmRXMteVEiLCJpYXQiOjE3NjM0MzU2NDUsImV4cCI6MTc2MzQzNTcwNX0.b220yLLQ1FhQh5NYjC-BUPMFvdWoEU7ws9z8wV6FJWs
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMOlvMDFFWAa2d3xCm5EJjB01g4MrW-cQ4mEtH2KIm0TrCnN5REIOqI53L&s=10" group-title="Animacion" tvg-id="TL+ElSalvador" tvg-name="TL+ El Salvador", TL+ El Salvador
-https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQ2J66KgmFlYUX0jzB57YGnvuQbUhHFB14SxBM2wC3DQwDdHZtLrVDSBjHElpGIxkEOmXCRQaa6D_5oiXMBYNH4OkbnDteITS-3ZtzUO3zma21TIKDFvMToEHGFeJQq8nrAVJ7gd6yS7vSOyFZNyLpCQJOaYSOg9hV-3hQwHKeqLZkR_KTO2xMnLUAVgTF/w557-h466/2296_sin_titulo_20261018190700.png" group-title="Animacion" tvg-id="TL+SantaAna(ElSalvador)" tvg-name="TL+ Santa Ana (El Salvador)", TL+ Santa Ana (El Salvador)
-https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/c66dd57b6f5e78859ea3262d9bac5ab7dea70ce044dbcf04ed2214b471e87e4f.png" group-title="Clasicos" tvg-id="Canal17TVNosara" tvg-name="Canal 17 TV Nosara", Canal 17 TV Nosara
-https://nosaravdo.online:3707/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3896-294x165-FFFFFF.jpg" group-title="Clasicos" tvg-id="BestClasicosTV" tvg-name="Best Clasicos TV", Best Clasicos TV
-https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
+#EXTINF:-1 tvg-logo="https://static.radio.es/images/broadcasts/f3/84/19158/c300.png" group-title="Radios" tvg-id="OtakuMusicRadio" tvg-name="Otaku Music Radio", Otaku Music Radio
+https://kathy.torontocast.com:2880/;?type=http&nocache=1606748882
