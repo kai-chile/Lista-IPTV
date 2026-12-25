@@ -53,7 +53,7 @@ https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/mono.ts.m3u8
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://static0.gamerantimages.com/wordpress/wp-content/uploads/2020/10/toonami.jpg?w=1200&h=900&fit=crop" group-title="Animacion" tvg-id="TOONAMI" tvg-name="TOONAMI", TOONAMI
 https://envivo.cncity.live/hls/envivo.m3u8
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/imgs/loco/logo_white.png" group-title="Animacion" tvg-id="SPSNKTV" tvg-name="SPSNKTV", SPSNKTV
+#EXTINF:-1 tvg-logo="https://sintoniza.tv/wp-content/uploads/2026/09/spsnk-tv.png" group-title="Animacion" tvg-id="SPSNKTV" tvg-name="SPSNKTV", SPSNKTV
 https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/supersonikatv/livestream1/chunks.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Animacion" tvg-id="Primired" tvg-name="Primired", Primired
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
@@ -176,5 +176,5 @@ http://cast.animenexusla.com:8000/animenexus
 https://stream.miradio.in/proxy/fanworld/stream?1792442160106=
 #EXTINF:-1 tvg-logo="https://cdn.colombia.com/canales/anime-plus-radio-4682-v1.jpg" group-title="Radios" tvg-id="AnimePlus" tvg-name="Anime Plus", Anime Plus
 https://stream-175.zeno.fm/rfun7q8bt8quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyZnVuN3E4YnQ4cXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Imx3cmllcGpwUlVhZTY4QTZmRXMteVEiLCJpYXQiOjE3NjM0MzU2NDUsImV4cCI6MTc2MzQzNTcwNX0.b220yLLQ1FhQh5NYjC-BUPMFvdWoEU7ws9z8wV6FJWs
-#EXTINF:-1 tvg-logo="https://static.radio.es/images/broadcasts/f3/84/19158/c300.png" group-title="Radios" tvg-id="OtakuMusicRadio" tvg-name="Otaku Music Radio", Otaku Music Radio
+#EXTINF:-1 tvg-logo="https://cdn-radiotime-logos.tunein.com/s169598q.png" group-title="Radios" tvg-id="OtakuMusicRadio" tvg-name="Otaku Music Radio", Otaku Music Radio
 https://kathy.torontocast.com:2880/;?type=http&nocache=1606748882
