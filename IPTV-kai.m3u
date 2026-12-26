@@ -33,8 +33,6 @@ https://cdnlive.klicgo.net/hls/maxanime/0_1/index.m3u8?tkn=3884766574
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1262595444368199687/xluAUH_A_400x400.jpg" group-title="Animacion" tvg-id="MagicKidsOk" tvg-name="Magic Kids Ok", Magic kids Ok
 https://kali.vdopanel.com:3365/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1262595444368199687/xluAUH_A_400x400" group-title="Animacion" tvg-id="MagicPlus" tvg-name="Magic Plus", Magic Plus
-https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/chunks.m3
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1262595444368199687/xluAUH_A_400x400.jpg" group-title="Animacion" tvg-id="ElMagicHD" tvg-name="El Magic HD", El Magic HD
 https://kali.vdopanel.com:3365/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2025/05/canal-retro-magico-150x84.jpg" group-title="Animacion" tvg-id="RetroMagico" tvg-name="Retro Magico", Retro Magico
