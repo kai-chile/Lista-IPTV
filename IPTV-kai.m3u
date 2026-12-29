@@ -15,6 +15,7 @@ https://gateway33.vaughnsoft.net/vl/necrox.m3u8
 #EXTINF:-1  tvg-logo="https://janimotion.com/favicon.png" group-title="Animacion" tvg-id="Janimotion" tvg-name="Janimotion", Janimotion
 https://janimotion.com/hls/janimotion/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/488_Anime_Zone_TV.png" group-title="Animacion" tvg-id="AnimeStation2" tvg-name="AnimeStation 2", AnimeStation 2 (Vaughnsoft)
+https://gateway33.vaughnsoft.net/vl/animastation.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrJ7F3_R_52vRnB6kgltnjWLeueqEDV5AVbQ9Y9E-EfD7soCzMPrcAsyTnbfWXEI_GH0i-F6GGik7fWLv-Jk0RBE3XAtDM4QOLf8oY209RbIkfTmsan2-Vn5h-SdCWIgpsIQSLyJv_tGm96SiBr3pGdYcf4GM0o0RCsCxHp65UY3CHJBufvZFdUPaMvGM/s1600/anxtvlivelg.png" group-title="Animacion" tvg-id="AnimeXTV" tvg-name="Anime XTV", Anime XTV
 http://146.19.49.197:81/live/animextv_hi/index.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png" group-title="Animacion" tvg-id="DreikoTV" tvg-name="Dreiko TV", Dreiko TV
@@ -31,8 +32,6 @@ https://183.giatvcdn.com/ssh101/ssh101/gogoplay/chunks.m3u8
 https://cdnlive.klicgo.net/hls/maxanime/0_1/index.m3u8?tkn=3884766574
 #EXTINF:-1  tvg-logo="https://pbs.twimg.com/profile_images/1262595444368199687/xluAUH_A_400x400.jpg" group-title="Animacion" tvg-id="MagicKids" tvg-name="Magic Kids", Magic Kids 
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1262595444368199687/xluAUH_A_400x400.jpg" group-title="Animacion" tvg-id="MagicKidsOk" tvg-name="Magic Kids Ok", Magic kids Ok
-https://kali.vdopanel.com:3365/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1262595444368199687/xluAUH_A_400x400.jpg" group-title="Animacion" tvg-id="ElMagicHD" tvg-name="El Magic HD", El Magic HD
 https://kali.vdopanel.com:3365/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2025/05/canal-retro-magico-150x84.jpg" group-title="Animacion" tvg-id="RetroMagico" tvg-name="Retro Magico", Retro Magico
@@ -55,7 +54,7 @@ https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts
 https://envivo.cncity.live/hls/envivo.m3u8
 #EXTINF:-1 tvg-logo="https://sintoniza.tv/wp-content/uploads/2026/09/spsnk-tv.png" group-title="Animacion" tvg-id="SPSNKTV" tvg-name="SPSNKTV", SPSNKTV
 https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/supersonikatv/livestream1/chunks.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Animacion" tvg-id="Primired" tvg-name="Primired", Primired
+#EXTINF:-1 tvg-logo="https://sintoniza.tv/wp-content/uploads/2026/12/primired-300x300.png" group-title="Animacion" tvg-id="Primired" tvg-name="Primired", Primired
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/spTSnzcp/Logo-Anime-Visi-n.png" group-title="Animacion" tvg-id="AnimeVision" tvg-name="Anime Vision", Anime Vision
 https://daiconnect.com/live/hls/tvup/tvfy-animevision/.m3u8
@@ -81,6 +80,8 @@ http://186.148.196.100:8000/play/a00h
 http://190.60.39.218:8000/play/a026
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIOKLxuEMiAtCRAN3BlffWGcUuUmiTIGsImlqKyK7tows-GXyz_Y-EQvs&s=10" group-title="Animacion" tvg-id="Animotion" tvg-name="Animotion", Animotion
 http://190.60.39.218:8000/play/a03d
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrR2UoqhlB_Q7q8jPXasPErlL0Do3wUjsqKT8vN_VHvuhOeEA0uDP3Dcg&s=10" group-title="Animacion" tvg-id="CanalBuzz" tvg-name="Canal buzz", Canal Buzz
+https://183.giatvcdn.com/ssh101/ssh101/canalbuzz2026/playlist.m3u8
 
 
 ########## Clasicos ##########
@@ -117,6 +118,10 @@ https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/playlist.m3u8
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1dMJh582uegH2pvIzK7JFZBqpEFJJl3tn86xFU5d6qyKo_93zu1SimNybTlmiB49uU4yNdYQzyyrItSvgJSE0X8qhT2lDkr_guWxWUAZe8HqwoEVA0rCCq7Gw6Eiocw06v_yrCX5j_1k/s1600/cooltext322362673602554.png" group-title="Internacional" tvg-id="TIGUERITOS" tvg-name="TIGUERITOS", TIGUERITOS
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9FJ6ksL6kwgFIw9qGQsf9f0Js544ghLh6oXBspyydawAM4JY_qXzS-Xdj&s=10" group-title="Internacional" tvg-id="Canal9SanLuis" tvg-name="Canal 9 San luis", Canal 9 San luis
+https://vivo.solumedia.com:19360/canalnueve/canalnueve.m3u8
+#EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/32c2b9903528a7b3d0c322dd05eac390a68653d630592df4962ec5b2c815dd07.png" group-title="Internacional" tvg-id="UniTV" tvg-name="UniTV", UniTV
+https://vcp6.myplaytv.com/unitv/unitv/chunklist_w1464487653.m3u8
 
 
 ########## Peliculas ##########
@@ -137,6 +142,9 @@ http://38.210.105.10:8000/play/a0ja
 http://45.186.254.75:8000/play/a07j
 #EXTINF:-1 tvg-logo="https://fmh.la/img/logo_family.png" group-title="Peliculas" tvg-id="FMHFamily" tvg-name="FMH Family", FMH Family
 http://38.210.105.10:8000/play/a07q
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxEiEVQ2M1nlWE9LVjqMX51J9esTHJAIG44Llb0SVT4pUVTUc4FZjy0VY&s=10" group-title="Peliculas" tvg-id="Animash" tvg-name="Animash", Animash
+http://181.78.121.15:8000/play/a00h
+
 
 ########## General ##########
 
