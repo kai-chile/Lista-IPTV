@@ -22,8 +22,6 @@ http://146.19.49.197:81/live/animextv_hi/index.m3u8
 https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
 #EXTINF:-1  tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="Animacion" tvg-id="LMSTV" tvg-name="Canal LMS", Canal LMS
 https://183.giatvcdn.com/ssh101/ssh101/canallms/chunks.m3u8
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjWRlf2MwJwIRS5gIHbHFRnAr5qv99bQ6uvfAphWENhMZbfiluvcSh95Q&s=10" group-title="Animacion" tvg-id="JetixRetro" tvg-name="Jetix Retro", Jetix Retro
-https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjWRlf2MwJwIRS5gIHbHFRnAr5qv99bQ6uvfAphWENhMZbfiluvcSh95Q&s=10" group-title="Animacion" tvg-id="JetixHD" tvg-name="Jetix HD", Jetix HD
 https://app.viloud.tv/hls/channel/bb9a97feec50f7a1b3e1473d38f5fc59.m3u8
 #EXTINF:-1  tvg-logo="https://cdn.m3u.cl/logo/1535_Gogo_Play_Bolivia_HD.png" group-title="Animacion" tvg-id="Gogoplay" tvg-name="Gogoplay TV", Gogoplay TV
@@ -34,8 +32,6 @@ https://cdnlive.klicgo.net/hls/maxanime/0_1/index.m3u8?tkn=3884766574
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1262595444368199687/xluAUH_A_400x400.jpg" group-title="Animacion" tvg-id="ElMagicHD" tvg-name="El Magic HD", El Magic HD
 https://kali.vdopanel.com:3365/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1262595444368199687/xluAUH_A_400x400.jpg" group-title="Animacion" tvg-id="MagicPlus" tvg-name="Magic Plus", Magic Plus
-https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2025/05/canal-retro-magico-150x84.jpg" group-title="Animacion" tvg-id="RetroMagico" tvg-name="Retro Magico", Retro Magico
 https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://delminetworksllc.odoo.com/web/image/website/1/logo/Delmi%20Networks%20LLC?unique=17818d8" group-title="Animacion" tvg-id="Delmi" tvg-name="Delmi", Delmi
