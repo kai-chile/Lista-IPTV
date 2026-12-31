@@ -84,6 +84,8 @@ http://190.60.39.218:8000/play/a026
 http://190.60.39.218:8000/play/a03d
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrR2UoqhlB_Q7q8jPXasPErlL0Do3wUjsqKT8vN_VHvuhOeEA0uDP3Dcg&s=10" group-title="Animacion" tvg-id="CanalBuzz" tvg-name="Canal buzz", Canal Buzz
 https://183.giatvcdn.com/ssh101/ssh101/canalbuzz2026/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/12/29/01/179848367272/81e2466e4b5b_480_270.jpeg" group-title="Animacion" tvg-id="AnimeTV" tvg-name="Anime TV", Anime TV
+https://live-evg13.tv360.bitel.com.pe/bitel/animetv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 
 
 ########## Clasicos ##########
