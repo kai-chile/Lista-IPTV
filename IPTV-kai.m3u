@@ -38,6 +38,8 @@ https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
 https://kali.vdopanel.com:3365/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2025/05/canal-retro-magico-150x84.jpg" group-title="Animacion" tvg-id="RetroMagico" tvg-name="Retro Magico", Retro Magico
 https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209343.png?1797306196" group-title="Animacion" tvg-id="RetroToons" tvg-name="Retro Toons", Retro Toons
+https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://delminetworksllc.odoo.com/web/image/website/1/logo/Delmi%20Networks%20LLC?unique=17818d8" group-title="Animacion" tvg-id="Delmi" tvg-name="Delmi", Delmi
 https://183.giatvcdn.com/giatvplayout7/giatv-209474/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNTU2OWE0YWYtMjRlMS00NTUwLWJmZWUtODFhNzJiMGJlMzI3XkEyXkFqcGc@._V1_.jpg" group-title="Animacion" tvg-id="TheSimpsons" tvg-name="The Simpsons", The Simpsons
